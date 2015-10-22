@@ -11,4 +11,9 @@ For further information and user documentation, click on the following links:
 
 * [Download and Run](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
 * [Getting Started](https://github.com/HamdaBinteAjmal/PROFET/wiki/2.-Getting-Started)
-* 
+* [Generating DBN Structure](https://github.com/HamdaBinteAjmal/PROFET/wiki/3.-Generating-DBN-Structure)
+* * [Entering Mathematical Models](https://github.com/HamdaBinteAjmal/PROFET/wiki/3a.-Entering-Mathematical-Models)
+* [Viewing the Structure of the DBN](https://github.com/HamdaBinteAjmal/PROFET/wiki/4.-Viewing-the-Structure-of-the-DBN)
+* [Running Inference](https://github.com/HamdaBinteAjmal/PROFET/wiki/5.-Running-Inference)
+* [Plotting Inferred Data](https://github.com/HamdaBinteAjmal/PROFET/wiki/6.-Plotting-Inferred-Data)
+* [Saving, Opening and Creating a New Project](https://github.com/HamdaBinteAjmal/PROFET/wiki/7.-Saving,-Opening-and-Creating-a-new-Project)
