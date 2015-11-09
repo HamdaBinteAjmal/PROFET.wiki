@@ -3,8 +3,11 @@
 </div>
 #Overview
 
-PROFET is an open source Java based GUI software application that creates Dynamic Bayesian Networks (DBN) based on mathematical models and infers model parameters over time. It provides implementation of standard ﬁxed time step **Particle Filtering** and **Adaptive Time Particle Filtering** algorithms on DBNs derived from Ordinary Diﬀerential Equations (ODEs) incorporating ﬁrst order Euler Solver. A set of deterministic ODEs is mapped to a DBN, which then incorporates the eﬀects of noises, data and model uncertainty and generates solutions using ﬁrst order Euler solver. It can be used to individualize model parameters over time using temporal data streams. 
-Mathematical models of diﬀerent physical systems are generally available in form of ODEs in engineering, medical and biomedical text books and research publications. They embody existing Expert Knowledge. But, these models are usually idealizations and are limited in their applicability in the real world. For example, in the ﬁeld of medicine, mathematical models are published for all approved drugs and used to determine safe dosage regimes for average patient. But, critically ill patients’ unique parameters can vary considerably from those of the average patient. To account for the uncertainty that exists in the real world, we map mathematical models in form of ordinary diﬀerential equations (ODEs) to DBN to infer model parameters over time. The framework explicitly models noise as measurement uncertainty and parameter uncertainty and then reduces the uncertainty over time by individualizing model parameters using real-time evidence .By doing this; we bypass the knowledge elicitation bottleneck.
+PROFET is an open source Java based GUI software application that creates Dynamic Bayesian Networks (DBN) based on mathematical models and infers model parameters over time. It provides implementations of standard ﬁxed time step **Particle Filtering** and **Adaptive Time Particle Filtering** algorithms on DBNs derived from Ordinary Differential Equations (ODEs).
+
+A set of deterministic ODEs is entered by the user and PROFET maps them to a DBN, which incorporates the effects of noise, data and model uncertainty. PROFET generates solutions using a ﬁrst order Euler solver. The resulting DBN framework can be used to individualize model parameters over time using temporal data streams.
+
+Mathematical models of dfferent physical systems are generally available in the form of ODEs in engineering, medical and biomedical text books and research publications. They embody existing Expert Knowledge. But these models are usually idealizations and are limited in their applicability in the real world. For example, in the ﬁeld of medicine, mathematical models are published for all approved drugs and used to determine safe dosage regimes for the average patient. However critically ill patients’ unique parameters can vary considerably from those of the average patient. To account for the uncertainty that exists in the real world, we map mathematical models in the form of ODEs to a DBN to infer model parameters over time. The framework explicitly models noise as measurement uncertainty and parameter uncertainty and then reduces the uncertainty over time by individualizing model parameters using real-time evidence. By doing this we bypass the knowledge elicitation bottleneck typically associated with building DBNs.
 
 ***
 For further information and user documentation, click on the following links:
@@ -13,7 +16,7 @@ For further information and user documentation, click on the following links:
   * [Running the Application](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
   * [Compiling Source Code](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
 * [Getting Started](https://github.com/HamdaBinteAjmal/PROFET/wiki/2.-Getting-Started)
-* [Generating DBN Structure](https://github.com/HamdaBinteAjmal/PROFET/wiki/3.-Generating-DBN-Structure)
+* [Generating the DBN Structure](https://github.com/HamdaBinteAjmal/PROFET/wiki/3.-Generating-DBN-Structure)
   * [Entering Mathematical Models](https://github.com/HamdaBinteAjmal/PROFET/wiki/3a.-Entering-Mathematical-Models)
   * [Choosing Model Parameters](https://github.com/HamdaBinteAjmal/PROFET/wiki/3.-Generating-DBN-Structure)
   * [Setting Natural Time step of the DBN](https://github.com/HamdaBinteAjmal/PROFET/wiki/3.-Generating-DBN-Structure)
