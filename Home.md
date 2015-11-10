@@ -8,7 +8,12 @@ PROFET is an open source Java based GUI software application that creates Dynami
 A set of deterministic ODEs is entered by the user and PROFET maps them to a DBN, which incorporates the effects of noise, data and model uncertainty. PROFET generates solutions using a ﬁrst order Euler solver. The resulting DBN framework can be used to individualize model parameters over time using temporal data streams.
 
 Mathematical models of dfferent physical systems are generally available in the form of ODEs in engineering, medical and biomedical text books and research publications. They embody existing Expert Knowledge. But these models are usually idealizations and are limited in their applicability in the real world. For example, in the ﬁeld of medicine, mathematical models are published for all approved drugs and used to determine safe dosage regimes for the average patient. However critically ill patients’ unique parameters can vary considerably from those of the average patient. To account for the uncertainty that exists in the real world, we map mathematical models in the form of ODEs to a DBN to infer model parameters over time. The framework explicitly models noise as measurement uncertainty and parameter uncertainty and then reduces the uncertainty over time by individualizing model parameters using real-time evidence. By doing this we bypass the knowledge elicitation bottleneck typically associated with building DBNs.
-
+***
+This Wiki contains help documention on how to use PROFET. If you are interested in the underlying theoretical concepts, read the following papers.
+* C. G. Enright, M. G. Madden, N. Madden,<b> Bayesian Networks for Mathematical Models: Techniques for Automatic Construction and Efficient Inference </b>, International Journal of Approximate Reasoning 54, no. 2 (2013): 323-42.
+* C. G. Enright, M. G. Madden, N. Madden, J. G. Laffey, <b>Clinical Time Series Data Analysis using Mathematical Models and DBNs.</b>, M. Peleg, N. Lavrac, C. Combi (Eds.), Artificial Intelligence in Medicine in Europe, Vol. 6747 of Lecture Notes in Computer Science, Springer, 2011, pp. 159–168. 
+* C. G. Enright, M. G. Madden, S. Russell, N. Aleks, G. Manley, J. Laffey, B. Harte, A. Mulvey, N. Madden,<b> Modelling Glycaemia in ICU patients: A Dynamic Bayesian Network Approach</b>, Proceedings of BIOSIGNALS-2010, Part of the 3rd International Joint Conference on Biomedical Engineering Systems and Technologies, Valencia, 2010.
+* S. Russell and P. Norvig, <b>Artificial Intelligence: A Modern Approach (3rd Edition)</b>, 3rd ed. Prentice Hall, 2009.
 ***
 For further information and user documentation, click on the following links:
 
