@@ -18,7 +18,7 @@ This Wiki contains help documention on how to use PROFET. If you are interested 
 ***
 For further information and user documentation, click on the following links:
 
-* [Download and Run](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
+* [Download and Run](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run) 
   * [Running the Application](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
   * [Compiling Source Code](https://github.com/HamdaBinteAjmal/PROFET/wiki/1.-Download-and-Run)
 * [Getting Started](https://github.com/HamdaBinteAjmal/PROFET/wiki/2.-Getting-Started)
